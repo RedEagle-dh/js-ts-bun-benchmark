@@ -1,0 +1,16 @@
+{
+  "name": "js-ts-bun-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark comparing native JavaScript vs TypeScript execution with Bun",
+  "type": "module",
+  "scripts": {
+    "benchmark": "bun run src/benchmark.ts",
+    "benchmark:quick": "SUITES=1 ITERATIONS=3 bun run src/benchmark.ts",
+    "benchmark:normal": "SUITES=10 ITERATIONS=5 bun run src/benchmark.ts",
+    "benchmark:thorough": "SUITES=50 ITERATIONS=5 bun run src/benchmark.ts",
+    "benchmark:extensive": "SUITES=100 ITERATIONS=10 bun run src/benchmark.ts",
+    "benchmark:cold": "bun run src/benchmark-cold.ts",
+    "benchmark:runtime": "bun run src/benchmark-runtime.ts",
+    "compile": "bun build src/workload.ts --outfile dist/workload.js --target bun"
+  }
+}
